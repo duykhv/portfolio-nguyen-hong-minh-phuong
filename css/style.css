@@ -109,3 +109,4 @@ svg .dau,svg .chop,svg .duoi,svg .noi,svg .ve,svg .kinh,svg .la,svg .den,svg .du
 @media(max-width:760px){.bai>.sao,#du-an>.sao{display:none}.dai-pho{height:80px}.meo-mai{bottom:40px}}
 @media print{.dai-pho{height:22mm;width:100%}.day-dien{width:100%}#du-an .dai-pho{height:52mm}.meo-mai{bottom:11mm}}
 .troi-sao{position:absolute;left:0;right:0;top:0;height:42%;z-index:-1}@media screen{#du-an{padding-bottom:clamp(130px,25vh,320px)}#du-an .dai-pho{height:clamp(100px,22svh,300px)}}@media(max-width:760px){.troi-sao{display:none}#du-an .dai-pho{height:90px!important}}
+#tong-ket>.trang-tri{max-width:none}
